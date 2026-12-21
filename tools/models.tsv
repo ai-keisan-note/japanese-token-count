@@ -1,0 +1,25 @@
+key	label	developer	repo	kind	file	note
+gpt-o200k	GPT-5 系・GPT-4.1・GPT-4o・o3・o4-mini（o200k_base）	OpenAI	tiktoken:o200k_base	tiktoken	dl/tkcache/o200k_base.tiktoken	tiktoken 0.14.0 がこれらのモデルに対応付けている語彙
+gpt-cl100k	GPT-4・GPT-3.5（cl100k_base）	OpenAI	tiktoken:cl100k_base	tiktoken	dl/tkcache/cl100k_base.tiktoken	古い世代。比較のため
+gpt-oss	gpt-oss	OpenAI	openai/gpt-oss-20b	hf	dl/tok/gpt-oss/tokenizer.json
+gemma4	Gemma 4	Google	google/gemma-4-31B-it	hf	dl/tok/gemma4/tokenizer.json
+gemma3	Gemma 3	Google	unsloth/gemma-3-27b-it	hf	dl/tok/gemma3/tokenizer.json	google/gemma-3-27b-it は同意が必要なため unsloth の複製から取得
+qwen3.5	Qwen3.5	Alibaba（Qwen）	Qwen/Qwen3.5-9B	hf	dl/tok/qwen3.5/tokenizer.json
+qwen3.6	Qwen3.6	Alibaba（Qwen）	Qwen/Qwen3.6-35B-A3B	hf	dl/tok/qwen3.6/tokenizer.json
+qwen3.8	Qwen3.8	Alibaba（Qwen）	Qwen/Qwen3.8-27B	hf	dl/tok/qwen3.8/tokenizer.json
+qwen4	Qwen4	Alibaba（Qwen）	Qwen/Qwen4-35B-A3B	qwen4	dl/tok/qwen4/tiktoken.model	公式の tiktoken.model と tokenization_qwen4.py の分け方の規則で数え、tokenizer-compat/tokenizer.json と一致を確認
+llama3.1	Llama 3.1・3.3（Llama 3 系）	Meta	unsloth/Llama-3.1-8B-Instruct	hf	dl/tok/llama3.1/tokenizer.json	meta-llama は同意が必要なため unsloth の複製から取得
+ministral3	Ministral 3・Devstral 2	Mistral AI	mistralai/Ministral-3-14B-Instruct-2512	hf	dl/tok/ministral3/tokenizer.json
+deepseek-v3.2	DeepSeek-V3.2	DeepSeek	deepseek-ai/DeepSeek-V3.2	hf	dl/tok/deepseek-v3.2/tokenizer.json
+glm-4.7	GLM-4.7	Z.ai	zai-org/GLM-4.7-Flash	hf	dl/tok/glm-4.7/tokenizer.json
+kimi-k2.5	Kimi K2.5	Moonshot AI	moonshotai/Kimi-K2.5	kimi	dl/tok/kimi-k2.5/tiktoken.model	公式の tiktoken.model と tokenization_kimi.py の分け方の規則で数えた
+minimax-m3	MiniMax-M3	MiniMax	MiniMaxAI/MiniMax-M3	hf	dl/tok/minimax-m3/tokenizer.json
+mimo-v2.6	MiMo-V2.6	Xiaomi	XiaomiMiMo/MiMo-V2.6-Flash-RL	hf	dl/tok/mimo-v2.6/tokenizer.json
+nemotron-3.5	Nemotron 3.5・Nemotron 3 Super	NVIDIA	nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16	hf	dl/tok/nemotron-3.5/tokenizer.json
+granite-4.1	Granite 4.1	IBM	ibm-granite/granite-4.1-3b	hf	dl/tok/granite-4.1/tokenizer.json
+lfm2.5	LFM2.5	Liquid AI	LiquidAI/LFM2.5-1.2B-Instruct	hf	dl/tok/lfm2.5/tokenizer.json
+olmo-3	OLMo 3	Ai2	allenai/Olmo-3-7B-Instruct	hf	dl/tok/olmo-3/tokenizer.json
+phi-4-mini	Phi-4-mini	Microsoft	microsoft/Phi-4-mini-instruct	hf	dl/tok/phi-4-mini/tokenizer.json
+north-mini-code	North Mini Code 1.0	Cohere	CohereLabs/North-Mini-Code-1.0	hf	dl/tok/north-mini-code/tokenizer.json
+llm-jp-4	LLM-jp-4	国立情報学研究所（LLM-jp）	llm-jp/llm-jp-4-8b-instruct	hf	dl/tok/llm-jp-4/tokenizer.json
+sarashina2.2	Sarashina2.2	SB Intuitions	sbintuitions/sarashina2.2-3b-instruct-v0.1	spm	dl/tok/sarashina2.2/tokenizer.model	SentencePiece のモデルで数えた

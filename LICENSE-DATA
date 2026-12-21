@@ -1,0 +1,9 @@
+データ（data/）と自作の文章（corpus/ の ja_chat・ja_email・ja_tech・ja_explain・en_chat・en_email・en_tech・en_explain）は、
+クリエイティブ・コモンズ 表示 4.0 国際 ライセンス（CC BY 4.0）で提供します。
+
+Copyright (c) 2026 AI計算ノート (https://pasc15.org/)
+
+ライセンスの全文：https://creativecommons.org/licenses/by/4.0/legalcode.ja
+出典の書き方の例：AI計算ノート「トークン数は日本語で何文字？24モデルの実測表と、文字数から料金を出す計算機」（2026年12月21日測定） https://pasc15.org/japanese-token-count/
+
+corpus/ja_law.txt（日本国憲法）は著作権法第13条により権利の目的とならず、corpus/ja_novel.txt（夏目漱石『坊っちゃん』、青空文庫）は保護期間が切れた作品です。

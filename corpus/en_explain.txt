@@ -1,0 +1,19 @@
+AI models that write text do not read characters as they are.
+Text is first split into small pieces called "tokens."
+In English, a single word often becomes a single token.
+In Japanese, on the other hand, one hiragana or kanji character may become one token, while commonly used words may be grouped into one token.
+How text is split is determined by a mechanism called a "tokenizer," which is defined for each model.
+
+The number of tokens matters to users in two ways.
+The first is price.
+Many AI services calculate their fees based on the number of tokens in the text you send and the text they write.
+Even for the same text, a model that splits it into smaller tokens will produce more tokens and cost more.
+The second is the length of text that can be handled at once.
+The amount a model can read at one time is set as the "context length" in tokens, so the more tokens there are, the shorter the text you can fit.
+
+The number of tokens also matters when you run a model on your own computer.
+This is because the longer the context, the more memory is needed to keep track of intermediate calculations.
+Also, writing speed is often expressed as "how many tokens per second," so even at the same speed, a model that fits more characters into one token will feel faster in Japanese.
+
+For this reason, when choosing a model to use in Japanese, it is important to look not only at price lists and speed figures but also at how many tokens Japanese text becomes.
+Even with the same price of "so much per million tokens," the amount you actually pay changes depending on how many tokens 10,000 Japanese characters become.

@@ -1,0 +1,44 @@
+## CSVファイルの売上を月ごとに集計する
+
+このスクリプトは、売上の記録が入ったCSVファイルを読み込み、月ごとの合計金額を計算して表示します。
+CSVファイルには「日付」「商品名」「金額」の3つの列があるものとします。
+日付は「2026-12-01」のような形で書かれている必要があります。
+
+```python
+import csv
+from collections import defaultdict
+
+def summarize_by_month(path):
+    # 月ごとの合計を入れる辞書（最初はすべて0）
+    totals = defaultdict(int)
+    with open(path, encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            month = row["日付"][:7]  # 「2026-12」の部分だけを取り出す
+            try:
+                totals[month] += int(row["金額"])
+            except ValueError:
+                # 金額が数字でない行は飛ばして、警告を出す
+                print(f"読み飛ばした行: {row}")
+    return dict(sorted(totals.items()))
+
+if __name__ == "__main__":
+    result = summarize_by_month("sales.csv")
+    for month, total in result.items():
+        print(f"{month}: {total:,}円")
+```
+
+実行すると、次のように表示されます。
+
+```
+2026-10: 1,250,000円
+2026-11: 980,500円
+2026-12: 1,432,000円
+```
+
+注意点が2つあります。
+1つ目は、ファイルの文字コードです。
+Excelで保存したCSVはShift_JISになっていることが多く、そのままでは読み込みでエラーが出ます。
+その場合は、`encoding="cp932"` に書き換えてください。
+2つ目は、金額の列にカンマが入っている場合です。
+「1,000」のような値は `int()` で数字に変換できないので、先に `replace(",", "")` でカンマを取り除く必要があります。

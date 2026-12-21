@@ -1,0 +1,52 @@
+{
+ "texts": {
+  "ja_chat": {
+   "chars": 636,
+   "sha256": "9bc9e1330126e0c53ee1821e55abae49984c2ab2a78c78cb12d600c1da807672"
+  },
+  "en_chat": {
+   "chars": 1616,
+   "sha256": "58d2f2f2b34e31d7924efeb91c6b754f7823cf64365f8ecc792230bebe41db98"
+  },
+  "ja_email": {
+   "chars": 647,
+   "sha256": "843071a67d2ceb89af93a311ab15822032c464a19a7cb4261ae0098eb3e7af2d"
+  },
+  "en_email": {
+   "chars": 1499,
+   "sha256": "1eeec3d4febcf6497f80ea5255846aa858f2431e4ab2e403dddbd3dd437a917e"
+  },
+  "ja_tech": {
+   "chars": 1097,
+   "sha256": "6bb9b2c852f7be0aad9af2f1c8833d8566f70be9a52e2d0f518132dbdbbcc02a"
+  },
+  "en_tech": {
+   "chars": 1588,
+   "sha256": "1f031c7c94874ed47ebbe893be78758cf6ade5102d6622ea082045880e699d67"
+  },
+  "ja_explain": {
+   "chars": 689,
+   "sha256": "1115b0f09a90a6d79fc9353ee71ceb13c1f89b5d9c91836d08daedfa36ad19b6"
+  },
+  "en_explain": {
+   "chars": 1601,
+   "sha256": "f444c6d79ea8a1d070d1a948676de12c6f81014a94aae8e86e1c0521bda9742e"
+  },
+  "ja_law": {
+   "chars": 4131,
+   "sha256": "cb08e85298908cda7c8e372a8c1536e718813158787faf442e853ffe59f20c35"
+  },
+  "ja_novel": {
+   "chars": 7499,
+   "sha256": "fdcb34ec79dd7ca5f08c4fefbf00b6eec5422406ebe5dd72f803b1e77813a76a"
+  }
+ },
+ "genres": {
+  "chat": "チャットの依頼文",
+  "email": "ビジネスメール",
+  "tech": "技術文書（コード入り）",
+  "explain": "説明文",
+  "law": "法令（日本国憲法 前文〜第40条）",
+  "novel": "小説（坊っちゃん 第一章）"
+ }
+}

@@ -1,0 +1,44 @@
+## Summing sales by month from a CSV file
+
+This script reads a CSV file containing sales records, calculates the total amount for each month, and displays it.
+We assume that the CSV file has three columns: "date," "product," and "amount."
+The date must be written in a format such as "2026-12-01."
+
+```python
+import csv
+from collections import defaultdict
+
+def summarize_by_month(path):
+    # Dictionary that holds the total for each month (all 0 at first)
+    totals = defaultdict(int)
+    with open(path, encoding="utf-8") as f:
+        reader = csv.DictReader(f)
+        for row in reader:
+            month = row["date"][:7]  # Take only the "2026-12" part
+            try:
+                totals[month] += int(row["amount"])
+            except ValueError:
+                # Skip rows whose amount is not a number, and print a warning
+                print(f"Skipped row: {row}")
+    return dict(sorted(totals.items()))
+
+if __name__ == "__main__":
+    result = summarize_by_month("sales.csv")
+    for month, total in result.items():
+        print(f"{month}: {total:,} yen")
+```
+
+When you run it, you will see output like this.
+
+```
+2026-10: 1,250,000 yen
+2026-11: 980,500 yen
+2026-12: 1,432,000 yen
+```
+
+There are two things to watch out for.
+The first is the character encoding of the file.
+CSV files saved from Excel are often in Shift_JIS, and reading them as they are will cause an error.
+In that case, change it to `encoding="cp932"`.
+The second is when the amount column contains commas.
+A value such as "1,000" cannot be converted to a number with `int()`, so you need to remove the commas first with `replace(",", "")`.
